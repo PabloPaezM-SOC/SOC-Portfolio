@@ -11,4 +11,4 @@ Blue Team analyst focused on detection & incident response.
 ...Etc
 
 ## Stack
-Elastic SIEM · Kibana · Auditbeat · Atomic Red Team · MITRE ATT&CK
+Elastic SIEM · Kibana · Auditbeat · Atomic Red Team · MITRE ATT&CK · Wireshark

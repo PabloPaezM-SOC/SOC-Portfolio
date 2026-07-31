@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05-Scripts_Automatizacion/filtro emails.md",
+                "file": "04-Labs_Network/Incident Report - Fake Google Authenticator Malvertising & TeamViewer Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "filtro emails"
+              "title": "Incident Report - Fake Google Authenticator Malvertising & TeamViewer Abuse"
             }
           }
         ]
@@ -185,15 +185,18 @@
   },
   "active": "c110ebcd94742bb9",
   "lastOpenFiles": [
+    "04-Labs_Network/Incident Report - NetSupport Manager RAT Infection.md",
+    "04-Labs_Network/Incident Report - Lumma Stealer Infostealer Activity.md",
+    "04-Labs_Network/Incident Report - Fake Google Authenticator Malvertising & TeamViewer Abuse.md",
     "06-Templates/template_labs_networking.md",
+    "04-Labs_Network/README.MD.md",
+    "README.md",
     "05-Scripts_Automatizacion/filtro emails.md",
     "05-Scripts_Automatizacion",
     "00-Bienvenida-README.md.md",
     "06-Templates/template_Incidentes_Completos.md.md",
     "06-Templates/alerta_LetsDefend.md.md",
     "06-Templates/alerta_template.md.md",
-    "README.md",
-    "04-Labs_Network/Incident Report Lumma Stealer Infostealer Activity.md",
     "Pasted image 20260706011232.png",
     "Index.base",
     "04-Labs_Network/Images/Pasted image 20260706011151.png",
@@ -202,8 +205,6 @@
     "04-Labs_Network/Images/Pasted image 20260706011045.png",
     "04-Labs_Network/Images/Pasted image 20260706001903.png",
     "04-Labs_Network/Images/Sin título.md",
-    "04-Labs_Network/README.MD.md",
-    "04-Labs_Network/Incident Report NetSupport Manager RAT Infection.md",
     "04-Labs_Network/Sin nombre",
     "04-Labs_Network/Images",
     "04-Labs_Network",
@@ -225,7 +226,6 @@
     "02_Incidentes_Completos/Malware",
     "01-ALERTAS/Post_Login/2026-02-02_Lateral_Movement.md.md",
     "Index.md.md",
-    "01-ALERTAS/Authentication/Credential_Stuffing/2026-02-02_Credential_Stuffing_Externo.md.md",
     "02_Incidentes_Completos/Data_Exfiltration",
     "02_Incidentes_Completos/Cloud_Compromise"
   ]
