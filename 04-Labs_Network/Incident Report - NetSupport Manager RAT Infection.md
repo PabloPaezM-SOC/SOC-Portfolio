@@ -1,5 +1,4 @@
 
-
 ## 📝 Executive Summary
 On February 28, 2026, at 19:55 UTC, a signature hit for **NetSupport Manager RAT** was detected in the SIEM originating from an internal host communicating with the malicious external IP `45.131.214.85` over TCP port 443. A packet capture (pcap) was analyzed to identify and profile the infected asset.
 
@@ -44,4 +43,3 @@ Through deep packet analysis of the `nbns`, `kerberos`, and `samr` protocols, th
 ### 📌 Analyst Notes
 *This write-up serves as a reference for handling Remote Access Trojans (RATs) that abuse port 443/HTTPS to disguise interactive callback beacons within standard web traffic.*
 
-![[Pasted image 20260706001903.png]]
