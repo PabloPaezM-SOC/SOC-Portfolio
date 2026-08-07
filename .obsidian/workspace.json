@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04-Labs_Network/Incident Report - Lumma Stealer or koi C2 Activity.md",
+                "file": "01-ALERTAS/Phishing/2026-08-04_suspicious_powershell.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Incident Report - Lumma Stealer or koi C2 Activity"
+              "title": "2026-08-04_suspicious_powershell"
             }
           }
         ]
@@ -185,13 +185,18 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "c110ebcd94742bb9",
+  "active": "df24d5203cf2cda9",
   "lastOpenFiles": [
+    "06-Templates/template_labs_networking.md",
+    "04-Labs_Network/Incident Report - BITS Abuse & Direct IP C2 Activity.md",
+    "04-Labs_Network/Incident Report - Lumma Stealer Infostealer Activity.md",
     "04-Labs_Network/Incident Report - Fake Google Authenticator Malvertising & TeamViewer Abuse.md",
+    "04-Labs_Network/Incident Report - Lumma Stealer or koi C2 Activity.md",
     "04-Labs_Network/Incident Report - NetSupport Manager RAT Infection.md",
     "04-Labs_Network/Incident Report - NetSupport RAT Activity.md",
-    "04-Labs_Network/Incident Report - Lumma Stealer or koi C2 Activity.md",
-    "04-Labs_Network/Incident Report - Lumma Stealer Infostealer Activity.md",
+    "04-Labs_Network/README.MD.md",
+    "01-ALERTAS/Phishing/2026-08-04_suspicious_powershell.md",
+    "01-ALERTAS/Phishing/2026-02-02_OAuth_Phishing.md.md",
     "04-Labs_Network/Images/2026-08-01 02-43-46.png",
     "04-Labs_Network/Images/2026-08-01 02-49-59.png",
     "2026-08-01 03-34-02.png",
@@ -200,8 +205,6 @@
     "2026-08-01 02-55-18.png",
     "2026-08-01 02-45-45.png",
     "2026-08-01 02-42-09.png",
-    "06-Templates/template_labs_networking.md",
-    "04-Labs_Network/README.MD.md",
     "README.md",
     "Index.base",
     "00-Bienvenida-README.md.md",
@@ -228,9 +231,6 @@
     "02_Incidentes_Completos/Malware/2026-02-24_Malware_Word_Macro_C2.md.md",
     "03_Labs_reales/Elastic_SIEM/Sin nombre",
     "03_Labs_reales/Elastic_SIEM",
-    "01-ALERTAS/Post_Login/2026-02-05_2026-02-05_Post_Login_Suspicious_Activity.md.md",
-    "02_Incidentes_Completos/Account_Compromise/2026-02-14_Account_Compromise_OAuth_Persistence_C2.md.md",
-    "02_Incidentes_Completos/Account_Compromise/2026-02-07_Suspicious_Authentication_Data_Access.md.md",
     "02_Incidentes_Completos/Malware",
     "02_Incidentes_Completos/Data_Exfiltration",
     "02_Incidentes_Completos/Cloud_Compromise"

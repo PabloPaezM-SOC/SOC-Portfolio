@@ -36,11 +36,18 @@ Through deep packet analysis of the `[Protocols used, e.g., http, nbns, kerberos
 
 ## 🛠️ Methodology & Analytical Steps
 
-1. **C2 & Domain Discovery:** Filtered the traffic using the malicious IP `ip.addr == [Malicious IP]` to locate the initial callback beacons and identify the associated domains or web objects involved in the infection.
-2. **Host Profiling:** Utilized the `nbns` [or `dhcp`] filter to isolate name registration traffic, accurately mapping the internal source IP to its corporate computer asset name.
-3. **Identity Extraction:** Applied a strict Kerberos filter (`kerberos.CNameString`) to capture authentication tickets exchanged with the Domain Controller, uncovering the active user account session.
-4. **Deep Verification:** Inspected the remote SAMR protocol structures [or LDAP queries] via payload text string search to safely retrieve the definitive full display name of the targeted employee.
+* **C2 & Domain Discovery:** Filtered traffic using `ip.addr == [Malicious IP]` and `[http.request / tls.handshake.type == 1]` to locate initial callback beacons, trace domain resolution, and expose associated web objects or URI paths.
 
+* **Protocol & Behavior Analysis:** Inspected request headers, User-Agent strings, and transport patterns to identify anomalous behavior, non-standard traffic, or the abuse of native system utilities / LOLBins (e.g., `Microsoft BITS`, `curl`, `PowerShell`).
+
+* **Artifact Extraction & Hashing:** Utilized Wireshark's `File -> Export Objects -> [HTTP / SMB]` to isolate downloaded malicious binaries/payloads and generated cryptographic hashes via Linux CLI (`sha256sum` / `hashid`) for threat intelligence cross-referencing.
+  (If the lab or exercise need to comfirm a binary)
+
+* **Host Profiling:** Utilized the `nbns` [or `dhcp`] filter to isolate name registration traffic, accurately mapping internal source IP `[Infected IP]` and MAC address `[Infected MAC]` to corporate asset `[Infected Hostname]`.
+
+* **Identity Extraction:** Applied a strict Kerberos filter (`kerberos.CNameString`) to capture authentication tickets exchanged with Domain Controller `[DC IP]`, uncovering active user account session `[User Account]`.
+
+* **Deep Verification:** Inspected remote SAMR protocol structures [or LDAP queries] via payload text string search to safely retrieve the definitive full display name of targeted employee `[User Full Name]`.
 ---
 ### 📌 Analyst Notes
 *This write-up documents the baseline identification of a network asset compromise. [Add custom notes about the specific malware behavior or recommended remediation steps here].*
