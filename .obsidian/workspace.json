@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-ALERTAS/Phishing/2026-08-04_suspicious_powershell.md",
+                "file": "05-Scripts_Automatizacion/Script_Filtro_emails.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-08-04_suspicious_powershell"
+              "title": "Script_Filtro_emails"
             }
           }
         ]
@@ -185,17 +188,24 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "df24d5203cf2cda9",
+  "active": "c110ebcd94742bb9",
   "lastOpenFiles": [
-    "06-Templates/template_labs_networking.md",
-    "04-Labs_Network/Incident Report - BITS Abuse & Direct IP C2 Activity.md",
+    "README.md",
+    "05-Scripts_Automatizacion/Script_Filtro_emails.md",
+    "04-Labs_Network/Incident Report - Lumma Stealer or koi C2 Activity.md",
     "04-Labs_Network/Incident Report - Lumma Stealer Infostealer Activity.md",
     "04-Labs_Network/Incident Report - Fake Google Authenticator Malvertising & TeamViewer Abuse.md",
-    "04-Labs_Network/Incident Report - Lumma Stealer or koi C2 Activity.md",
+    "04-Labs_Network/README.MD.md",
+    "03_Labs_reales/Elastic_SIEM/2026-04-23_Nmap_Scan_Detection_Discovery_Elastic_SIEM.md.md",
+    "03_Labs_reales/Elastic_SIEM/2026-03-05_SSH_Brute_Force_Detenction_Elastic_SIEM_UPDATE.MD.md",
     "04-Labs_Network/Incident Report - NetSupport Manager RAT Infection.md",
     "04-Labs_Network/Incident Report - NetSupport RAT Activity.md",
-    "04-Labs_Network/README.MD.md",
+    "06-Templates/template_labs_networking.md",
+    "03_Labs_reales/Elastic_SIEM/2026-03-05_Malicious_Cron_Task_Detection_Elastic_SIEM.md.md",
+    "03_Labs_reales/Elastic_SIEM/2026-03-16_Sudo_Abuse_And_Privilege_Escalation_Elastic.md.md",
+    "03_Labs_reales/Elastic_SIEM/2026-04-23_Tool_Transfer_C2_Elastic_SIEM.md.md",
     "01-ALERTAS/Phishing/2026-08-04_suspicious_powershell.md",
+    "04-Labs_Network/Incident Report - BITS Abuse & Direct IP C2 Activity.md",
     "01-ALERTAS/Phishing/2026-02-02_OAuth_Phishing.md.md",
     "04-Labs_Network/Images/2026-08-01 02-43-46.png",
     "04-Labs_Network/Images/2026-08-01 02-49-59.png",
@@ -205,11 +215,9 @@
     "2026-08-01 02-55-18.png",
     "2026-08-01 02-45-45.png",
     "2026-08-01 02-42-09.png",
-    "README.md",
     "Index.base",
     "00-Bienvenida-README.md.md",
     "04-Labs_Network/Images/Pasted image 20260706011232.png",
-    "05-Scripts_Automatizacion/filtro emails.md",
     "05-Scripts_Automatizacion",
     "06-Templates/template_Incidentes_Completos.md.md",
     "06-Templates/alerta_LetsDefend.md.md",
@@ -219,13 +227,8 @@
     "04-Labs_Network/Sin nombre",
     "04-Labs_Network/Images",
     "04-Labs_Network",
-    "03_Labs_reales/Elastic_SIEM/2026-04-23_Tool_Transfer_C2_Elastic_SIEM.md.md",
-    "03_Labs_reales/Elastic_SIEM/2026-03-16_Sudo_Abuse_And_Privilege_Escalation_Elastic.md.md",
-    "03_Labs_reales/Elastic_SIEM/2026-04-23_Nmap_Scan_Detection_Discovery_Elastic_SIEM.md.md",
     "03_Labs_reales/Elastic_SIEM/2026-03-12_System_Information_Discovery_detected_Elastic_SIEM.md.md",
     "03_Labs_reales/Elastic_SIEM/2026-03-12_Event_Triggered_Execution_Elastic_SIEM.MD.md",
-    "03_Labs_reales/Elastic_SIEM/2026-03-05_SSH_Brute_Force_Detenction_Elastic_SIEM_UPDATE.MD.md",
-    "03_Labs_reales/Elastic_SIEM/2026-03-05_Malicious_Cron_Task_Detection_Elastic_SIEM.md.md",
     "Untitled.canvas",
     "03_Labs_reales/Elastic_SIEM/2026-03-05_SSH_Brute_Force_Detection_Elastic.md.md",
     "02_Incidentes_Completos/Malware/2026-02-24_Malware_Word_Macro_C2.md.md",

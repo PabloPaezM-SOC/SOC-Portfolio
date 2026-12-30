@@ -48,7 +48,16 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 ## 📂 Portfolio Directory Structure
 
 ```text
-├── 03-Labs_reales/         #SIEM analysis & logs incidents reports
+├── 03-Labs_reales/         #Analysis & logs incidents reports
+	├──Elastic_SIEM/        #SIEM analysis & logs incidents reports
+	└──LetsDefend/           #Letsdefend practice and analysis.
+	
 ├── 04-Labs_Network/       # Network analysis & PCAP incident reports
+	├──Incident Report - BITS Abuse & Direct IP C2 Activity
+	├──Incident Report - Fake Google Authenticator Malversiting & Abuse
+	├──Incident Report - Lumma Stealer Infostealer Activity
+	└──Incident Report - Lumma Stealer or koi C2 Activity
+	
 ├── 05-Scripts_Automation/  # Helper scripts (Python/Bash) for SOC triage
+	└──Script_Filtro_emails
 └── 06-Templates/           # Standardized Incident & Alert templates
