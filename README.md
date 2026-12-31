@@ -21,7 +21,7 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 | [NetSupport Manager RAT Infection](./04-Labs_Network/Incident%20Report%20-%20NetSupport%20Manager%20RAT%20Infection.md)                                            | RAT / Remote Access   | Wireshark, HTTP, NBNS / DHCP                   | Remote Access Abuse, C2 Beacons                      |
 | [Lumma Stealer Infostealer Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20Infostealer%20Activity.md)                                        | Infostealer           | Wireshark, TLS/SNI, NBNS / DHCP                | Data Exfiltration, Typosquatting                     |
 | [NetSupport RAT Activity](./04-Labs_Network/Incident%20Report%20-%20NetSupport%20RAT%20Activity.md)                                                                | RAT / C2              | Wireshark, TLS/SNI, Kerberos, SAMR             | Remote Access Abuse, C2 Beacons                      |
-| [Lumma Stealer or koi C2 Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20or%20koi%20C2%20Activity.md)                                        |                       | Wireshark, TLS/SNI, NBNS / DHCP Kerberos, SAMR | C2 Beacons, Payloads                                 |
+| [Lumma Stealer or koi C2 Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20or%20koi%20C2%20Activity.md)                                        | C2 Identification     | Wireshark, TLS/SNI, NBNS / DHCP Kerberos, SAMR | C2 Beacons, Payloads                                 |
 | [BITS Abuse & Direct IP C2 Activity](./04-Labs_Network/Incident%20Report%20-%20BITS%20Abuse%20&%20Direct%20IP%20C2%20Activity.md)                                  | C2 & Domain Discovery | Wireshark, Kerberos, SAMR, NBNS / DHCP         | Malicious IP, C2 Beacons, Traffic Pattern            |
 
 ### 🚨 SIEM & Detection Labs
@@ -55,6 +55,14 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 ```text
 ├── 03-Labs_reales/         #Analysis & logs incidents reports
 	├──Elastic_SIEM/        #SIEM analysis & logs incidents reports
+		├──2026-03-05_Malicious_Cron_Task_Detection_Elastic_SIEM.md
+		├──2026-03-05_SSH_Brute_Force_Detenction_Elastic_SIEM_UPDATE.md
+		├──2026-03-12_Event_Triggered_Execution_Elastic_SIEM.MD
+		├──2026-03-12_System_Information_Discovery_detected_Elastic_SIEM.md
+		├──2026-03-16_Sudo_Abuse_And_Privilege_Escalation_Elastic.md
+		├──2026-04-23_Nmap_Scan_Detection_Discovery_Elastic_SIEM.md
+		└──2026-04-23_Tool_Transfer_C2_Elastic_SIEM.md
+		
 	└──LetsDefend/           #Letsdefend practice and analysis.
 	
 ├── 04-Labs_Network/       # Network analysis & PCAP incident reports
