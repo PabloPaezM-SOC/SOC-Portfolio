@@ -25,13 +25,16 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 | [BITS Abuse & Direct IP C2 Activity](./04-Labs_Network/Incident%20Report%20-%20BITS%20Abuse%20&%20Direct%20IP%20C2%20Activity.md)                                  | C2 & Domain Discovery | Wireshark, Kerberos, SAMR, NBNS / DHCP         | Malicious IP, C2 Beacons, Traffic Pattern            |
 
 ### 🚨 SIEM & Detection Labs
-| MITRE Technique   | Attack Description                        | Tooling                  | Detection Status |
-| :---------------- | :---------------------------------------- | :----------------------- | :--------------: |
-| **T1105**         | Ingress Tool Transfer                     | Elastic SIEM / Auditbeat |   🟢 Detected    |
-| **T1053**         | Malicious Cron Task / Persistence         | Elastic SIEM / Auditbeat |   🟢 Detected    |
-| **T1110**         | SSH Brute Force Attempt                   | Elastic SIEM / Kibana    |   🟢 Detected    |
-| **T1059**<br>     | Event-Triggered Execution                 | Elastic SIEM / Auditbeat |   🟢 Detected    |
-| **T1082 / T1548** | System Information Discovery / Sudo Abuse | Elastic SIEM / AuditbeaT |   🟢 Detected    |
+
+| MITRE Technique | Attack Description                | Tooling                  | Evidence                                                                                                   |
+| :-------------- | :-------------------------------- | :----------------------- | :--------------------------------------------------------------------------------------------------------- |
+| **T1105**       | Ingress Tool Transfer             | Elastic SIEM / Auditbeat | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-04-23_Tool_Transfer_C2_Elastic_SIEM.md)                   |
+| **T1053**       | Malicious Cron Task / Persistence | Elastic SIEM / Auditbeat | [🟢 Detected](2026-03-05_Malicious_Cron_Task_Detection_Elastic_SIEM.md)                                    |
+| **T1110**       | SSH Brute Force                   | Elastic SIEM / Kibana    | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-03-05_SSH_Brute_Force_Detenction_Elastic_SIEM_UPDATE)     |
+| **T1546**       | Event Triggered Execution         | Elastic SIEM / Auditbeat | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-03-12_Event_Triggered_Execution_Elastic_SIEM)             |
+| **T1082**       | System Information Discovery      | Elastic SIEM / Auditbeat | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-03-12_System_Information_Discovery_detected_Elastic_SIEM) |
+| **T1548**       | Sudo Abuse / Privilege Escalation | Elastic SIEM / Auditbeat | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-03-16_Sudo_Abuse_And_Privilege_Escalation_Elastic)        |
+| **T1046**       | Nmap Scan Detection               | Elastic SIEM             | [🟢 Detected](./03-Labs_reales/Elastic_SIEM/2026-04-23_Nmap_Scan_Detection_Discovery_Elastic_SIEM)         |
 
 ---
 
