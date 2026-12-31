@@ -15,18 +15,23 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 ## 🔬 Featured Incident Reports & Labs
 
 ### 🌐 Network Forensics & PCAP Analysis (`04-Labs_Network`)
-| Incident Report | Category / Threat | Key Tools / Protocols | Key IoCs & Techniques |
-| :--- | :--- | :--- | :--- |
-| [Fake Google Authenticator & TeamViewer Abuse](./04-Labs_Network/Incident%20Report%20-%20Fake%20Google%20Authenticator%20Malvertising.md) | Malvertising / C2 | Wireshark, DHCP, Kerberos, SAMR | `authenticatoor.org`, Startup Persistence, RDP Abuse |
-| [NetSupport Manager RAT Infection](./04-Labs_Network/Incident%20Report%20-%20NetSupport%20Manager%20RAT%20Infection.md) | RAT / Remote Access | Wireshark, HTTP, DNS | Remote Access Abuse, C2 Beacons |
-| [Lumma Stealer Infostealer Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20Infostealer%20Activity.md) | Infostealer | Wireshark, TLS/SNI, DNS | Data Exfiltration, Typosquatting |
+| Incident Report                                                                                                                                                    | Category / Threat     | Key Tools / Protocols                          | Key IoCs & Techniques                                |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------- | :--------------------------------------------- | :--------------------------------------------------- |
+| [Fake Google Authenticator & TeamViewer Abuse](./04-Labs_Network/Incident%20Report%20-%20Fake%20Google%20Authenticator%20Malvertising%20&%20TeamViewer%20Abuse.md) | Malvertising / C2     | Wireshark, NBNS / DHCP, Kerberos, SAMR         | `authenticatoor.org`, Startup Persistence, RDP Abuse |
+| [NetSupport Manager RAT Infection](./04-Labs_Network/Incident%20Report%20-%20NetSupport%20Manager%20RAT%20Infection.md)                                            | RAT / Remote Access   | Wireshark, HTTP, NBNS / DHCP                   | Remote Access Abuse, C2 Beacons                      |
+| [Lumma Stealer Infostealer Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20Infostealer%20Activity.md)                                        | Infostealer           | Wireshark, TLS/SNI, NBNS / DHCP                | Data Exfiltration, Typosquatting                     |
+| [NetSupport RAT Activity](./04-Labs_Network/Incident%20Report%20-%20NetSupport%20RAT%20Activity.md)                                                                | RAT / C2              | Wireshark, TLS/SNI, Kerberos, SAMR             | Remote Access Abuse, C2 Beacons                      |
+| [Lumma Stealer or koi C2 Activity](./04-Labs_Network/Incident%20Report%20-%20Lumma%20Stealer%20or%20koi%20C2%20Activity.md)                                        |                       | Wireshark, TLS/SNI, NBNS / DHCP Kerberos, SAMR | C2 Beacons, Payloads                                 |
+| [BITS Abuse & Direct IP C2 Activity](./04-Labs_Network/Incident%20Report%20-%20BITS%20Abuse%20&%20Direct%20IP%20C2%20Activity.md)                                  | C2 & Domain Discovery | Wireshark, Kerberos, SAMR, NBNS / DHCP         | Malicious IP, C2 Beacons, Traffic Pattern            |
 
 ### 🚨 SIEM & Detection Labs
-| MITRE Technique | Attack Description | Tooling | Detection Status |
-| :--- | :--- | :--- | :---: |
-| **T1105** | Ingress Tool Transfer | Elastic SIEM / Auditbeat | 🟢 Detected |
-| **T1053** | Malicious Cron Task / Persistence | Elastic SIEM / Auditbeat | 🟢 Detected |
-| **T1110** | SSH Brute Force Attempt | Elastic SIEM / Kibana | 🟢 Detected |
+| MITRE Technique   | Attack Description                        | Tooling                  | Detection Status |
+| :---------------- | :---------------------------------------- | :----------------------- | :--------------: |
+| **T1105**         | Ingress Tool Transfer                     | Elastic SIEM / Auditbeat |   🟢 Detected    |
+| **T1053**         | Malicious Cron Task / Persistence         | Elastic SIEM / Auditbeat |   🟢 Detected    |
+| **T1110**         | SSH Brute Force Attempt                   | Elastic SIEM / Kibana    |   🟢 Detected    |
+| **T1059**<br>     | Event-Triggered Execution                 | Elastic SIEM / Auditbeat |   🟢 Detected    |
+| **T1082 / T1548** | System Information Discovery / Sudo Abuse | Elastic SIEM / AuditbeaT |   🟢 Detected    |
 
 ---
 
@@ -37,7 +42,7 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 
 ### **Network Forensics & Packet Inspection**
 * **Active Hands-on:** Wireshark, TCPDump, HTTP/DNS Inspection
-* **Currently Exploring / In Learning:** TShark, Zeek (Bro)
+* **In Learning:** TShark, Zeek (Bro)
 
 ### **Threat Intelligence & Frameworks**
 * **Frameworks & Methods:** MITRE ATT&CK, IoC Extraction, Behavioral Analysis 
