@@ -1,19 +1,19 @@
 # Incident Report: [Malware/Threat Name] Activity
 
-## 📝 Executive Summary
+## Executive Summary
 On [Date], a high-severity signature hit for **[Signature Name]** was detected in the SIEM. The infected internal host was observed establishing outbound connections over TCP port [Port] to the malicious Command & Control (C2) server hosting the domain `[Malicious Domain]` on the IP address `[Malicious IP]`. A packet capture (pcap) was analyzed to profile the compromised endpoint and map the identity of the affected user.
 
 ---
 
-## 🔍 Investigation Details
+##  Investigation Details
 
-### 🏢 Environment Characteristics
+### Environment Characteristics
 * **LAN Segment:** `[LAN Subnet, e.g., 10.1.21.0/24]`
 * **Domain:** `[Company Domain]`
 * **Active Directory Name:** `[AD Name]`
 * **Domain Controller:** `[DC IP]` (`[DC Hostname]`)
 
-### 🚨 Indicators of Compromise (IoCs)
+### Indicators of Compromise (IoCs)
 * **Malicious IP / C2 Server:** `[Malicious IP]`
 * **Malicious Domain:** `[Malicious Domain]`
 * **Traffic Pattern:** [e.g., HTTP POST requests / DNS Beaconing] targeting `[Malicious URI/Path]` ([Brief traffic description]).

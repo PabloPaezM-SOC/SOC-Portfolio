@@ -21,13 +21,13 @@ On August 14, 2024, a high-severity signature hit for suspicious outbound BITS t
 
 Through deep packet analysis of the `http`, `nbns`, `kerberos`, and `samr` protocols, the affected internal endpoint was successfully identified:
 
-|**Metric**|**Value**|**Protocol Source**|
-|---|---|---|
-|**IP Address**|`10.8.15.133`|IPv4 Header|
-|**MAC Address**|`00:1c:bf:03:54:82`|Ethernet II|
-|**Host Name**|`DESKTOP-H8ALZBV`|NBNS / DHCP|
-|**User Account**|`plucero`|Kerberos (CNameString)|
-|**Full Name**|`pierce lucero`|SAMR / LDAP|
+| **Metric**       | **Value**           | **Protocol Source**    |
+| ---------------- | ------------------- | ---------------------- |
+| **IP Address**   | `10.8.15.133`       | IPv4 Header            |
+| **MAC Address**  | `00:1c:bf:03:54:82` | Ethernet II            |
+| **Host Name**    | `DESKTOP-H8ALZBV`   | NBNS / DHCP            |
+| **User Account** | `plucero`           | Kerberos (CNameString) |
+| **Full Name**    | `pierce lucero`     | SAMR / LDAP            |
 
 ### 🛠️ Methodology & Analytical Steps
 

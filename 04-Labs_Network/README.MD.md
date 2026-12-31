@@ -1,4 +1,4 @@
-# 🌐 Traffic Analysis & Malware Hunting Labs
+#  Traffic Analysis & Malware Hunting Labs
 
 Welcome to my network security repository! This section is dedicated exclusively to **Deep Packet Inspection (DPI)**, malware analysis, and threat hunting inside network traffic. 
 
@@ -6,7 +6,7 @@ Here, I document real-world incident response scenarios by analyzing packet capt
 
 ---
 
-## 🛠️ Core Skills & Protocols Covered
+##  Core Skills & Protocols Covered
 
 Through these labs, I actively analyze and hunt threats across key enterprise protocols:
 *   **DNS:** Identifying Command & Control (C2) domains, beaconing frequencies, and malicious data exfiltration.
