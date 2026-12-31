@@ -56,8 +56,11 @@ Cybersecurity enthusiast and Blue Team practitioner. I document real-world incid
 	├──Incident Report - BITS Abuse & Direct IP C2 Activity
 	├──Incident Report - Fake Google Authenticator Malversiting & Abuse
 	├──Incident Report - Lumma Stealer Infostealer Activity
-	└──Incident Report - Lumma Stealer or koi C2 Activity
+	├──Incident Report - Lumma Stealer or koi C2 Activity
+	├──Incident Report - NetSupport Manager RAT Infection
+	└──Incident Report - NetSupport RAT Activity
 	
 ├── 05-Scripts_Automation/  # Helper scripts (Python/Bash) for SOC triage
 	└──Script_Filtro_emails
+	
 └── 06-Templates/           # Standardized Incident & Alert templates
